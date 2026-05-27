@@ -1,0 +1,12 @@
+python-dotenv # to load the environment variables from .env file
+langchain-community # provides connectors and integrations for loaders, vector stores , embeddings etc.
+langchain-text-splitters # used to split large documents into smaller chunks before embedding
+langchain-huggingface #the embedding model that converts the chunks into vector representations
+chromadb #vector database to store the vector embeddings and perform similarity search
+langchain-chroma # langchain wrapper around chromadb to easily integrate it with langchain
+langchain-groq #integrate groq with langchain for fast inference
+sentence-transformers # the embedding models that the hugging face is going to use comes from this package
+unstructured #Extracts and parses content from various file formats, including PDFs, to prepare it for processing and analysis.
+unstructured[pdf] #adds PDF-specific dependencies to the unstructured package, enabling it to handle PDF files effectively.
+nltk #NLP toolkit used for text processing tasks such as tokenization, stemming, and stop word removal, which can be helpful in preparing text data for embedding and analysis.
+langchain-classic # to use the inbuilt RetreivalQA chain for question answering
